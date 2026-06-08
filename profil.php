@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Perusahaan</title>
+</head>
+
+<body>
+    
+    <?php include "navbar.php"; ?>
+
+    <hr>
+
+    <h1>Profil Perusahaan</h1>
+    <div id="konten">
+        <p>
+        PT Maju Jaya Teknologi merupakan perusahaan yang bergerak
+        di bidang pengembangan perangkat lunak dan solusi digital.
+    </p>
+    </div>
+
+    <script src="assets/js/script.js"></script>
+
+</body>
+
+</html>

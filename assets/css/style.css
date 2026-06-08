@@ -1,0 +1,153 @@
+/*untuk mengubah latar belakang atau backgrount belakang*/
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(242, 186, 201);
+    margin: 0;
+    padding: 0;
+}
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: nowrap;
+    flex-direction: column;
+}
+
+.box {
+    width: 30%;
+    padding: 20px;
+    background-color: rgb(255, 229, 236);
+    text-align: center;
+    border-radius: 5px;
+    margin: 10px;
+} 
+.box:hover {
+     background-color: #9f7979;
+ }
+ 
+ 
+/* Breakpoint tambahan untuk 576px */
+@media (min-width: 576px) {
+    .container {
+        flex-direction: row;
+        justify-content: space-around;
+        flex-wrap: wrap;
+    }
+
+    .box {
+        width: 40%;
+    }
+}
+
+/* Tulis style kustom Anda di sini */
+@media (min-width: 576px) {
+     nav a:hover {
+        background-color:lightblue;;
+     }
+}
+
+ @media (min-width: 768px) {
+    .container {
+        flex-direction: row;
+        justify-content: space-around;
+        flex-wrap: wrap;
+    }
+
+    .box {
+        width: 40%;
+    }
+}
+
+@media (min-width: 768px) {
+     nav a:hover {
+         background-color: #87b8f171;
+     }
+ }
+
+
+@media (min-width: 992px) {
+    .box {
+        width: 25%;
+    }
+}
+
+/*mengubah warna judul h1*/
+h1 {
+    color: rgb(75, 37, 37);
+    text-align: center;
+}
+
+p {
+    color: #555;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+img.logo {
+    display: block;
+    margin: 20px auto; 
+}
+
+/* Mengubah Warna Navigasi*/
+nav {
+    background-color: rgb(00, 30, 49);
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+ nav a {
+     display: block;
+     padding: 10px;
+ }
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.judul-utama {
+    color: rgb(89, 02, 3);
+}
+
+#konten {
+    padding: 20px;
+}
+
+div {
+    margin: 10px;
+    padding: 15px;
+    border: 1px solid white;
+    background-color: white;
+}
+
+/*mengubah efek warna pada menu*/
+nav a:hover {
+    color: rgb(102, 155, 188);
+}
+/*untuk mengubah ukuran kolom*/
+ input, textarea, select {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+ input[type="radio"],
+ input[type="checkbox"] {
+     width: auto;
+ }
+
+ /*untuk mengubah warna daftar/submit*/
+   button {
+     background-color: rgb(18, 66, 92);
+     color: rgb(241, 234, 234);
+     padding: 10px;
+     border: none;
+ }
